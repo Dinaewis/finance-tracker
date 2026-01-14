@@ -1,0 +1,112 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #f4f4f4;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.section {
+    margin-bottom: 20px;
+}
+
+input[type="number"], input[type="text"] {
+    padding: 8px;
+    width: 100%;
+    box-sizing: border-box;
+    margin-bottom: 5px;
+}
+
+button {
+    padding: 8px 16px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-right: 5px;
+}
+
+button:hover {
+    background: #0056b3;
+}
+
+.category {
+    border: 1px solid #ddd;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 4px;
+}
+
+.category h3 {
+    margin-top: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.items {
+    margin-bottom: 10px;
+}
+
+.item {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin-bottom: 5px;
+}
+
+.item input[type="text"] {
+    flex: 2;
+}
+
+.item input[type="number"] {
+    flex: 1;
+}
+
+.remove, .remove-category {
+    background: #dc3545;
+}
+
+.remove:hover, .remove-category:hover {
+    background: #c82333;
+}
+
+.total-expenses {
+    margin-top: 20px;
+    font-size: 1.1em;
+}
+
+.summary p {
+    font-size: 1.2em;
+    font-weight: bold;
+}
+
+.positive {
+    color: green;
+}
+
+.negative {
+    color: red;
+}
+
+.buttons {
+    text-align: center;
+}
+
+@media (max-width: 600px) {
+    .item {
+        flex-direction: column;
+    }
+    .item input {
+        width: 100%;
+    }
+}
